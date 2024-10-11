@@ -35,7 +35,7 @@ namespace PasswordGenerator
 
             string password = stringBuilder.ToString();
 
-            random.Shuffle(stringBuilder.ToString().ToCharArray());
+            random.Shuffle(password.ToCharArray());
 
             Console.WriteLine($"Generated Password: {password}");
             Clipboard.SetText(password);
